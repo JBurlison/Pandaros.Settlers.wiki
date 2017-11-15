@@ -1,0 +1,223 @@
+![Machines](https://imgur.com/Q78m0B9.png)
+Machines help your colonists out a bit! They need to be researched to be activated. 
+
+#### Machine Types:
+|Type|Description|
+|---|---|
+|![Miner](https://imgur.com/sdIwB2Q.png)|The Mining Machine. Mines at 2x the rate of a settler|
+|![StoneTurret](https://imgur.com/DgWcNtJ.png)|The Stone Turret. 50 Damage per shot. Fires twice as fast as a Colonist.|
+|![BronzeArrowTurret](https://imgur.com/e65jmAR.png)|The Bronze Arrow Turret. 100 Damage per shot. Fires twice as fast as a Colonist.|
+|![CrossbowTurret](https://imgur.com/3rvqDvA.png)|The Crossbow Turret. 300 Damage per shot. Fires twice as fast as a Colonist.|
+|![MatchlockTurret](https://imgur.com/zTrZbJf.png)|The Matchlock Turret. 500 Damage per shot. Fires twice as fast as a Colonist.|
+
+#### Fuel:
+The machinests will use the fuel in the order shown up to the max fuel % (100% by default 150% fully researched).
+
+|Type|Value|Will leave in Stockpile|
+|---|---|---|
+|Leaves|2%|100|
+|Coal Ore|20%|0|
+|Firewood|10%|0|
+|Straw|5%|100|
+
+#### Machine Repairs:
+The less damaged a machine the cheaper it is to fix:
+<table>
+    <tbody>
+        <tr>
+            <th>Icon</th>
+            <th>75% or less</th>
+            <th>50% or less</th>
+            <th>30% or less</th>
+            <th>10% or less</th>
+        </tr>
+        <tr>
+            <td><img src="https://imgur.com/sdIwB2Q.png" /></td>
+            <td>
+                <ul>
+                    <li>1x Planks</li>
+                    <li>1x Iron Rivet</li>
+                    <li>2x Copper Nails</li>
+                    <li>1x Copper Tools</li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>1x Planks</li>
+                    <li>1x Iron Rivet</li>
+                    <li>2x Copper Nails</li>
+                    <li>1x Copper Tools</li>
+                    <li>1x Copper Parts</li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>1x Planks</li>
+                    <li>1x Iron Rivet</li>
+                    <li>2x Copper Nails</li>
+                    <li>1x Copper Tools</li>
+                    <li>1x Wrought Iron</li>
+                    <li>2x Copper Parts</li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>1x Planks</li>
+                    <li>1x Iron Rivet</li>
+                    <li>2x Copper Nails</li>
+                    <li>1x Copper Tools</li>
+                    <li>1x Wrought Iron</li>
+                    <li>4x Copper Parts</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td><img src="https://imgur.com/DgWcNtJ.png" /></td>
+            <td>
+                <ul>
+                    <li>1x Stone Bricks</li>
+                    <li>1x Planks</li>
+                    <li>1x Copper Parts</li>
+                    <li>2x Copper Nails</li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>1x Stone Bricks</li>
+                    <li>1x Planks</li>
+                    <li>2x Copper Parts</li>
+                    <li>4x Copper Nails</li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>1x Stone Bricks</li>
+                    <li>1x Planks</li>
+                    <li>4x Copper Parts</li>
+                    <li>4x Copper Nails</li>
+                    <li>1x Sling</li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>1x Stone Bricks</li>
+                    <li>1x Planks</li>
+                    <li>6x Copper Parts</li>
+                    <li>6x Copper Nails</li>
+                    <li>2x Sling</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td><img src="https://imgur.com/e65jmAR.png" /></td>
+            <td>
+                <ul>
+                    <li>1x Stone Bricks</li>
+                    <li>1x Planks</li>
+                    <li>1x Copper Parts</li>
+                    <li>2x Copper Nails</li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>1x Stone Bricks</li>
+                    <li>1x Planks</li>
+                    <li>2x Copper Parts</li>
+                    <li>4x Copper Nails</li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>1x Stone Bricks</li>
+                    <li>1x Planks</li>
+                    <li>4x Copper Parts</li>
+                    <li>4x Copper Nails</li>
+                    <li>1x Bow</li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>1x Stone Bricks</li>
+                    <li>1x Planks</li>
+                    <li>6x Copper Parts</li>
+                    <li>6x Copper Nails</li>
+                    <li>2x Bow</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td><img src="https://imgur.com/3rvqDvA.png" /></td>
+            <td>
+                <ul>
+                    <li>1x Stone Bricks</li>
+                    <li>1x Planks</li>
+                    <li>1x Iron Rivet</li>
+                    <li>2x Copper Nails</li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>1x Stone Bricks</li>
+                    <li>1x Planks</li>
+                    <li>2x Iron Rivet</li>
+                    <li>4x Copper Nails</li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>1x Stone Bricks</li>
+                    <li>1x Planks</li>
+                    <li>4x Iron Rivet</li>
+                    <li>4x Copper Nails</li>
+                    <li>1x Crossbow</li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>1x Stone Bricks</li>
+                    <li>1x Planks</li>
+                    <li>6x Iron Rivet</li>
+                    <li>6x Copper Nails</li>
+                    <li>2x Crossbow</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td><img src="https://imgur.com/zTrZbJf.png" /></td>
+            <td>
+                <ul>
+                    <li>1x Stone Bricks</li>
+                    <li>1x Planks</li>
+                    <li>1x Steel Parts</li>
+                    <li>2x Copper Nails</li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>1x Stone Bricks</li>
+                    <li>1x Planks</li>
+                    <li>2x Steel Parts</li>
+                    <li>4x Copper Nails</li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>1x Stone Bricks</li>
+                    <li>1x Planks</li>
+                    <li>4x Steel Parts</li>
+                    <li>4x Copper Nails</li>
+                    <li>1x Matchlock Gun</li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>1x Stone Bricks</li>
+                    <li>1x Planks</li>
+                    <li>6x Steel Parts</li>
+                    <li>6x Copper Nails</li>
+                    <li>2x Matchlock Gun</li>
+                </ul>
+            </td>
+        </tr>
+    </tbody>
+</table>
