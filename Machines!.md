@@ -1,5 +1,5 @@
 ![Machines](https://imgur.com/Q78m0B9.png)
-Machines help your colonists out a bit! They need to be researched to be activated. 
+Machines help your colonists out a bit! They need to be researched to be activated and [Machinists](https://github.com/JBurlison/Pandaros.Settlers/wiki/Machinists!) to maintain them.
 
 #### Machine Types:
 |Type|Description|
