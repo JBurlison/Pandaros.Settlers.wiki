@@ -15,4 +15,4 @@
   * Crossbows
   * Matchlockgun
 * Job Training for most crafting jobs (25% reduction at 5)
-  * Master of all! End game research for an additional 30% reduction at 10)
+  * Master of all! (End game research for an additional 30% reduction at 10)
