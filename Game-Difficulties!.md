@@ -9,7 +9,7 @@ The game defaults to medium. Difficulty effects food consumption/waste, overall 
 |Insane|+80%|+80|70%|+200%|
 
 ### Commands
-* /difficulty normal (Normal food use)
+* /difficulty normal
 * /difficulty easy
 * /difficulty medium
 * /difficulty hard
