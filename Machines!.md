@@ -76,7 +76,6 @@ The less damaged a machine the cheaper it is to fix:
             <td>
                 <ul>
                     <li>1x Stone Bricks</li>
-                    <li>1x Planks</li>
                     <li>1x Copper Parts</li>
                     <li>2x Copper Nails</li>
                 </ul>
@@ -84,7 +83,6 @@ The less damaged a machine the cheaper it is to fix:
             <td>
                 <ul>
                     <li>1x Stone Bricks</li>
-                    <li>1x Planks</li>
                     <li>2x Copper Parts</li>
                     <li>4x Copper Nails</li>
                 </ul>
@@ -113,7 +111,6 @@ The less damaged a machine the cheaper it is to fix:
             <td>
                 <ul>
                     <li>1x Stone Bricks</li>
-                    <li>1x Planks</li>
                     <li>1x Copper Parts</li>
                     <li>2x Copper Nails</li>
                 </ul>
@@ -121,7 +118,6 @@ The less damaged a machine the cheaper it is to fix:
             <td>
                 <ul>
                     <li>1x Stone Bricks</li>
-                    <li>1x Planks</li>
                     <li>2x Copper Parts</li>
                     <li>4x Copper Nails</li>
                 </ul>
@@ -150,7 +146,6 @@ The less damaged a machine the cheaper it is to fix:
             <td>
                 <ul>
                     <li>1x Stone Bricks</li>
-                    <li>1x Planks</li>
                     <li>1x Iron Rivet</li>
                     <li>2x Copper Nails</li>
                 </ul>
@@ -158,7 +153,6 @@ The less damaged a machine the cheaper it is to fix:
             <td>
                 <ul>
                     <li>1x Stone Bricks</li>
-                    <li>1x Planks</li>
                     <li>2x Iron Rivet</li>
                     <li>4x Copper Nails</li>
                 </ul>
@@ -187,7 +181,6 @@ The less damaged a machine the cheaper it is to fix:
             <td>
                 <ul>
                     <li>1x Stone Bricks</li>
-                    <li>1x Planks</li>
                     <li>1x Steel Parts</li>
                     <li>2x Copper Nails</li>
                 </ul>
@@ -195,7 +188,6 @@ The less damaged a machine the cheaper it is to fix:
             <td>
                 <ul>
                     <li>1x Stone Bricks</li>
-                    <li>1x Planks</li>
                     <li>2x Steel Parts</li>
                     <li>4x Copper Nails</li>
                 </ul>
