@@ -2,7 +2,7 @@
 ## Armor!
 Once crafted YOU and your colonists will automatically equipt the best armor. You will always equipt the best armor before your colonists. Settlers will keep 5 sets of armor in the Stockpile for you and your knights and will give away any extra to the colony to wear.
 
-To see equipt armor use the /armor command!
+##### To see equipt armor use the **/armor** command!
 
 #### Damage Reduction:
 ||Copper|Bronze|Iron|Steel|
