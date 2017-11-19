@@ -9,8 +9,8 @@ Machines help your colonists out a bit! They need to be researched to be activat
 |![BronzeArrowTurret](https://imgur.com/e65jmAR.png)|The Bronze Arrow Turret. 100 Damage per shot. Fires twice as fast as a Colonist.|
 |![CrossbowTurret](https://imgur.com/3rvqDvA.png)|The Crossbow Turret. 300 Damage per shot. Fires twice as fast as a Colonist.|
 |![MatchlockTurret](https://imgur.com/zTrZbJf.png)|The Matchlock Turret. 500 Damage per shot. Fires twice as fast as a Colonist.|
-|![GateLever](https://imgur.com/O4XJTDa.png)|Gate Lever. Operates all gates within 20 blocks of it.|
-|![Gate](https://imgur.com/LczD3bD.png)|Iron Gate. When within range of a lever, at night the gate will close and during the day the gate will open. The gate opens 2 spaces from the bottom regardless of how tall or wide it is. The game must have 2 blocks above it empty, otherwise, it will destroy whatever is in these spots.|
+|![GateLever](https://imgur.com/O4XJTDa.png)|Gate Lever. Operates all gates within 20 blocks of it. The lever will need to be maintained about once per in game week by a machinist.|
+|![Gate](https://imgur.com/LczD3bD.png)|Iron Gate. When within range of a lever, at night the gate will close and during the day the gate will open. The gate opens 2 spaces from the bottom regardless of how tall or wide it is. The game must have 2 blocks above it empty, otherwise, it will destroy whatever is in these spots. Iron gates do not require a machinist.|
 
 #### Fuel:
 The machinests will use the fuel in the order shown up to the max fuel % (100% by default 150% fully researched).
