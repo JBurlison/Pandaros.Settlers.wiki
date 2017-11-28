@@ -1,4 +1,5 @@
 ![GitHub Logo](https://i.imgur.com/EnLRlLN.png)
+**[Full Image](https://camo.githubusercontent.com/1d14c4ccc30d06933b3b50ea880134c21a22208f/68747470733a2f2f692e696d6775722e636f6d2f456e4c526c4c4e2e706e67)**
 * Decreased food waste
 * Increased Settler Health (All colonists, up to 50 at level 5)
 * Additional Banners (Up to 20!)
