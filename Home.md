@@ -13,3 +13,4 @@ Welcome to the Pandaros.Settlers wiki!
 ## Jobs!
 * [Knights!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Knights!)
 * [Machinists!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Machinists!)
+* [Apothecary!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Apothecary!)
