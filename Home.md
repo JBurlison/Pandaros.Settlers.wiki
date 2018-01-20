@@ -1,5 +1,10 @@
 Welcome to the Pandaros.Settlers wiki!
 
+Special thanks to the following people:
+* Scarabol for the auto loader and colony empire work.
+* jjjjjjjack for the colony empire work.
+* SuperSmileyGaming for feature Ideas.
+
 ## Features!
 * [Research!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Research!)
 * [Game Difficulties!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Game-Difficulties!)
