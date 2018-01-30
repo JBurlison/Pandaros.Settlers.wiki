@@ -19,3 +19,5 @@ Special thanks to the following people:
 * [Knights!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Knights!)
 * [Machinists!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Machinists!)
 * [Apothecary!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Apothecary!)
+
+For [/loot item names](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/localization/en-US/translation.json) they are under the types node!
