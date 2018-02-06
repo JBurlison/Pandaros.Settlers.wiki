@@ -1,5 +1,7 @@
 Welcome to the Pandaros.Settlers wiki!
 
+[Configuration!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Configuration-File)
+
 Special thanks to the following people:
 * Scarabol for the auto loader and colony empire work.
 * jjjjjjjack for the colony empire work.
