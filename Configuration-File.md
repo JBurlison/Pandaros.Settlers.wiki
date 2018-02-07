@@ -11,7 +11,7 @@ Note: you must start the mod at least once for it to generate the configuration 
 |DifficutlyCanBeChanged|true|Allows players on the server to set their own difficulty, otherwise uses DefaultDifficulty|
 |DefaultDifficulty|Medium|The name of the default difficulty new players of the server will start on|
 |MinDifficulty|Normal|Minimum difficulty a player is allowed to set. This is the lowest of the difficulties Rank attribute|
-|OfflineColonies|true|When true, Colonists will be active and alive when players are offline. When false, after a player logs off a server, their colonists are saved and then removed until they log back on.|
+|OfflineColonies|true|When true, Colonists will be active and alive when players are offline. When false, after a player logs off a server, their colonists are saved and then removed until they log back on. **The \archive command can be used to clear existing colonies when this setting is false**|
 
 ## Difficulty Settings:
 |Setting|Description|
