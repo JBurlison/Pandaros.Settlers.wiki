@@ -1,6 +1,7 @@
 Welcome to the Pandaros.Settlers wiki!
 
-[Configuration!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Configuration-File)
+* [Configuration!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Configuration-File)
+* [Chat Commands!]https://github.com/JBurlison/Pandaros.Settlers/wiki/Chat-Commands)
 
 Special thanks to the following people:
 * Scarabol for the auto loader and colony empire work.
