@@ -1,5 +1,7 @@
 Welcome to the Pandaros.Settlers wiki!
 
+I have an Official server called Official Settlers! in game! complete with https://github.com/Scarabol/ColonyCommandsMod
+
 * [Configuration!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Configuration-File)
 * [Chat Commands!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Chat-Commands)
 
