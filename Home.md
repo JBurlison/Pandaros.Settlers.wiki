@@ -1,14 +1,7 @@
 Welcome to the Pandaros.Settlers wiki!
 
-I have an Official server called Official Settlers! in game! complete with https://github.com/Scarabol/ColonyCommandsMod
-
 * [Configuration!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Configuration-File)
 * [Chat Commands!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Chat-Commands)
-
-Special thanks to the following people:
-* Scarabol for the auto loader and colony empire work.
-* jjjjjjjack for the colony empire work.
-* SuperSmileyGaming for feature Ideas.
 
 ## Features!
 * [Research!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Research!)
@@ -26,3 +19,11 @@ Special thanks to the following people:
 * [Apothecary!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Apothecary!)
 
 For [/loot item names](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/localization/en-US/translation.json) they are under the types node!
+
+## Auto Updater!
+The mod will check Github once an hour for an update. The server console will notify you when a restart is required to apply the update. You may also use the /settlers command in game to check if there is a update or if the server restart is required.
+
+Special thanks to the following people:
+* Scarabol for the auto loader and colony empire work.
+* jjjjjjjack for the colony empire work.
+* SuperSmileyGaming for feature Ideas.
