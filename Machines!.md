@@ -11,6 +11,7 @@ Machines help your colonists out a bit! They need to be researched to be activat
 |![MatchlockTurret](https://imgur.com/zTrZbJf.png)|The Matchlock Turret. 500 Damage per shot. Fires twice as fast as a Colonist.|
 |![GateLever](https://imgur.com/O4XJTDa.png)|Gate Lever. Operates all gates within 20 blocks of it. The lever will need to be maintained about once per in game week by a machinist.|
 |![Gate](https://imgur.com/LczD3bD.png)|[Iron Gate](https://www.youtube.com/watch?v=3Ytj3hgl4rE). When within range of a lever, at night the gate will close and during the day the gate will open. The gate opens 2 spaces from the bottom regardless of how tall or wide it is. The game must have 2 blocks above it empty, otherwise, it will destroy whatever is in these spots. Iron gates do not require a machinist.|
+|![Teleport Pad](https://imgur.com/YbrKzcF.png)| Place 2 to link them. It's that simple! Pick one up and the other will be picked up too! Needs a Machinist to maintain at least one side.|
 
 ![Machines](https://imgur.com/MP3OW2G.png)
 
@@ -23,6 +24,7 @@ The machinests will use the fuel in the order shown up to the max fuel % (100% b
 |Firewood|10%|0|
 |Straw|5%|100|
 |Leaves|2%|100|
+|![mana](https://imgur.com/7P2DL5j.png)|5%|0 - Teleporters Only!|
 
 #### Machine Repairs:
 The less damaged a machine the cheaper it is to fix:
@@ -212,6 +214,41 @@ The less damaged a machine the cheaper it is to fix:
                     <li>4x Steel Parts</li>
                     <li>4x Copper Nails</li>
                     <li>2x Matchlock Gun</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td><img src="https://imgur.com/YbrKzcF.png" /></td>
+            <td>
+                <ul>
+                    <li>5x Stone Bricks</li>
+                    <li>2x Science Bag Basic</li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>5x Stone Bricks</li>
+                    <li>2x Science Bag Basic</li>
+                    <li>1x Science Bag Advanced</li>
+                    <li>1x Crystal</li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>5x Stone Bricks</li>
+                    <li>2x Science Bag Basic</li>
+                    <li>1x Science Bag Advanced</li>
+                    <li>2x Science Bag Colony</li>
+                    <li>2x Crystal</li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>5x Stone Bricks</li>
+                    <li>2x Science Bag Basic</li>
+                    <li>2x Science Bag Advanced</li>
+                    <li>2x Science Bag Colony</li>
+                    <li>2x Crystal</li>
                 </ul>
             </td>
         </tr>
