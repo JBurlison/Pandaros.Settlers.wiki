@@ -24,7 +24,7 @@ The machinests will use the fuel in the order shown up to the max fuel % (100% b
 |Firewood|10%|0|
 |Straw|5%|100|
 |Leaves|2%|100|
-|![mana](https://imgur.com/7P2DL5j.png)|20%|0 - Teleporters Only!|
+|![mana](https://imgur.com/7P2DL5j.png)|20%|0 - Teleporters Only! See [Mana](https://github.com/JBurlison/Pandaros.Settlers/wiki/Apothecary!)|
 
 #### Machine Repairs:
 The less damaged a machine the cheaper it is to fix:
