@@ -1,6 +1,6 @@
 The configuration file is located here by default:
 
-    C:\Program Files (x86)\Steam\steamapps\common\Colony Survival\gamedata\Pandaros.Settlers.json
+    C:\Program Files (x86)\Steam\steamapps\common\Colony Survival\gamedata\savegames\*WORLD-NAME*\Pandaros.Settlers.json
 
 
 Note: you must start the mod at least once for it to generate the configuration file.
