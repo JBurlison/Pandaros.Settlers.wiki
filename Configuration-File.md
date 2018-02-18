@@ -5,6 +5,8 @@ The configuration file is located here by default:
 
 Note: you must start the mod at least once for it to generate the configuration file.
 
+The command /settlersconfig will reload the configuration file.
+
 ## Settings
 |Setting|Default Value|Description|
 |---|---|---|
@@ -13,6 +15,8 @@ Note: you must start the mod at least once for it to generate the configuration 
 |MinDifficulty|Normal|Minimum difficulty a player is allowed to set. This is the lowest of the difficulties Rank attribute|
 |OfflineColonies|true|When true, Colonists will be active and alive when players are offline. When false, after a player logs off a server, their colonists are saved and then removed until they log back on. **The \archive command can be used to clear existing colonies when this setting is false**|
 |TeleportPadsRequireMachinists|false|When set to false, the teleport pads will not require maintenance from a machinist.|
+|TeleportPadCooldown|15|Cool down time between uses of the teleport pads for each player. Prevents being "bounced" between 2 pads uncontrollably.|
+
 
 ## Difficulty Settings:
 |Setting|Description|
