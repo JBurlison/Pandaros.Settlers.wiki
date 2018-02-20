@@ -1,6 +1,6 @@
 Bosses can be disabled with the chat command /bosses [on|off]
 
-All bosses will have the ![boss](https://i.imgur.com/kbH3fec.png) above their heads! 
+All bosses will have the ![boss](https://i.imgur.com/kbH3fec.png) above their heads! Bosses can spawn at ANY TIME. They are NOT night time exclusive.
 
 ## Bosses
 |Name|Description|
