@@ -6,7 +6,7 @@ Welcome to the Pandaros.Settlers wiki!
 ## Features!
 * [Research!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Research!)
 * [Game Difficulties!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Game-Difficulties!)
-* [Bosses](https://github.com/JBurlison/Pandaros.Settlers/wiki/Bosses!)
+* [Bosses!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Bosses!)
 * [Armor!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Armor!)
 * [Weapons!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Weapons!)
 * [Food!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Food!)
