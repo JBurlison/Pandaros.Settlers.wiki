@@ -1,0 +1,10 @@
+Bosses can be disabled with the chat command /bosses [on|off]
+
+All bosses will have the ![boss](https://i.imgur.com/kbH3fec.png) above their heads! 
+
+## Bosses
+|Name|Description|
+|---|---|
+|Zombie Queen|The Zombie Queen has the power to teleport herself or her zombies directly to your colonists. Cute but deadly!|
+|Juggernaut|A bit slower than regular zombies, but this guy packs a punch and can take crazy amounts of damage! Almost guarantee death if he hits you.|
+|Hoarder|Is a zombie invasion where the Hoarder shows up! The bodies are going to pile up for all his extra friends!|
