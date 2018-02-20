@@ -26,9 +26,9 @@ The mod will check Github once an hour for an update. The server console will no
 ## To install!
 Head on over to [Releases](https://github.com/JBurlison/Pandaros.Settlers/releases) and grab the latest version.
 
-unzip into mods folder in Steam\steamapps\common\Colony Survival\gamedata\mods\
+unzip into mods folder in `Steam\steamapps\common\Colony Survival\gamedata\mods\`
 
-The mod should be in \Steam\steamapps\common\Colony Survival\gamedata\mods\Pandaros\Settlers\
+The mod should be in `\Steam\steamapps\common\Colony Survival\gamedata\mods\Pandaros\Settlers\`
 
 #### Special thanks to the following people:
 * Scarabol for the auto loader and colony empire work.
