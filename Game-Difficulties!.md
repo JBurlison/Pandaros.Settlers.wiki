@@ -2,11 +2,11 @@ The game defaults to medium. Difficulty effects food consumption/waste, overall 
 
 |Difficulty|Monster Damage Reduction|Damage Taken|Max Machine Durability/Capacity/Fuel|Food Waste|ZombieQueenTargetTeleportHp|BossHPPerColonist|ZombieQueenTargetTeleportCooldownSeconds|
 |---|---|---|---|---|---|---|---|
-|Normal|0%|0|100%|0%|100|30|30|
-|Easy|+10%|+10|200%|+110%|100|30|30|
-|Medium|+35%|+50|100%|+125%|300|40|15|
-|Hard|+60%|+70|80%|+150%|500|50|10|
-|Insane|+80%|+80|70%|+200%|500|60|5|
+|Normal|0%|0|100%|0%|100|50|30|
+|Easy|+10%|+10|200%|+110%|100|50|30|
+|Medium|+35%|+50|100%|+125%|300|70|15|
+|Hard|+60%|+70|80%|+150%|500|80|10|
+|Insane|+80%|+80|70%|+200%|500|100|5|
 
 ### Commands
 * /difficulty normal
