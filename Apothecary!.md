@@ -1,6 +1,6 @@
 Apothecary creates magical reagents such as mana and bandages for you and your colonists.
 
-#### Medicine Types:
+#### Item Types:
 |Type|Description|
 |---|---|
 |![Bandage](https://imgur.com/Xkg5sAC.png)|Bandage. Instantly heals for 20 health then heals for 40 health over 5 seconds.|
