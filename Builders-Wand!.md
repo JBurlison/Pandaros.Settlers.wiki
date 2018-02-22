@@ -9,6 +9,6 @@ The builders wand has 4 modes:
    ![Imgur](https://i.imgur.com/3fuaUQe.png)
 * Vertical - Creates a line on a wall, vertically.
    ![builders Wand](https://i.imgur.com/DZsKOZP.png)
-* TopAndBottomX - for flat ground create a line on the X axis
-* TopAndBottomZ - for flat ground create a line on the Y axis
+* TopAndBottomX - for building on top or the bottom of blocks in a line on the X axis
+* TopAndBottomZ - for building on top or the bottom of blocks in a line on the Z axis
    ![Imgur](https://i.imgur.com/0whDi4r.png)
