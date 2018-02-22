@@ -18,9 +18,6 @@ The command /settlersconfig will reload the configuration file.
 |TeleportPadCooldown|15|Cool down time between uses of the teleport pads for each player. Prevents being "bounced" between 2 pads uncontrollably.|
 |MinBossSpawnTimeSeconds|900|Minimum time in seconds between boss spawns.|
 |MaxBossSpawnTimeSeconds|1800|Maximum time in seconds between boss spawns.|
-|MaxBossHP_Hoarder|10000|Maximum boss HP for Hoarder boss.|
-|MaxBossHP_Juggernaut|20000|Maximum boss HP for Juggernaut boss.|
-|MaxBossHP_ZombieQueen|10000|Maximum boss HP for Zombie Queen boss.|
 |BossesCanBeDisabled|true|disables the /bosses on/off command on the server|
 |MinColonistsCountForBosses|15|The minimum number of colonists required to get a boss spawn event| 
 
