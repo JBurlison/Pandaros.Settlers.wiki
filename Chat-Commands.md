@@ -4,3 +4,4 @@ All chat commands available in Settlers!
 * [\cta](https://github.com/JBurlison/Pandaros.Settlers/wiki/Call-to-Arms!)
 * [\armor](https://github.com/JBurlison/Pandaros.Settlers/wiki/Armor!#to-see-equipt-armor-use-the-armor-command)
 * [\difficulty](https://github.com/JBurlison/Pandaros.Settlers/wiki/Game-Difficulties!)
+* [\bosses [on|off]](https://github.com/JBurlison/Pandaros.Settlers/wiki/Bosses!)
