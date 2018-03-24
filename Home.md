@@ -2,6 +2,7 @@ Welcome to the Pandaros.Settlers wiki!
 
 * [Configuration!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Configuration-File)
 * [Chat Commands!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Chat-Commands)
+* [Damage Types Matrix](https://github.com/JBurlison/Pandaros.Settlers/wiki/Damage-Matrix)
 
 ## Features!
 * [Research!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Research!)
