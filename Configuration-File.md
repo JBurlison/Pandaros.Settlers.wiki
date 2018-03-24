@@ -18,8 +18,13 @@ The command /settlersconfig will reload the configuration file.
 |TeleportPadCooldown|15|Cool down time between uses of the teleport pads for each player. Prevents being "bounced" between 2 pads uncontrollably.|
 |MinBossSpawnTimeSeconds|900|Minimum time in seconds between boss spawns.|
 |MaxBossSpawnTimeSeconds|1800|Maximum time in seconds between boss spawns.|
-|BossesCanBeDisabled|true|disables the /bosses on/off command on the server|
+|BossesCanBeDisabled|true|disables the /bosses on/off command on the server.|
+|MonstersCanBeDisabled|true|disables the /monsters on/off command on the server.|
 |MinColonistsCountForBosses|15|The minimum number of colonists required to get a boss spawn event| 
+|MaxSettlersToggle|3|Max number of times a player can turn settlers on or off. 0 to disable toggling of settlers|
+|SettlersEnabled|true|Settlers enabled true will make it so settlers are enabled by default when people join the server. false to disable settlers for people by default when they join the server.|
+|RecruitmentCostPercentOfFood|.10|The percentage of a players total food it costs to recruit a colonist after 10 while settlers are enabled. 10% by default.|
+|ColonistsRecruitment|true|When true allows players to recruit colonists while settlers are enabled. When false, disables the ability to buy colonists after 10 colonists have been recruited and settlers are enabled. If settlers are disabled, colonists will always be able to be recruited, ignoring this setting.|
 
 Note: Boss HP is based on number of colonists. See [Difficulties](https://github.com/JBurlison/Pandaros.Settlers/wiki/Game-Difficulties!)
 
