@@ -1,6 +1,6 @@
 Bosses can be disabled with the chat command /bosses [on|off]
 
-All bosses will have the Boss icon above their heads! Bosses can spawn at ANY TIME. They are NOT night time exclusive. Bosses will NOT spawn while you are offline.
+All bosses will have the Boss icon above their heads! Bosses can spawn at ANY TIME. They are NOT night time exclusive. Bosses will NOT spawn while you are offline. Bosses have elemental armor and are effected by different [damage types](https://github.com/JBurlison/Pandaros.Settlers/wiki/Damage-Matrix).
 
 Boss Icon:
 
