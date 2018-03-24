@@ -11,7 +11,7 @@ Apothecary creates magical reagents such as mana and bandages for you and your c
 |![Elementium](https://imgur.com/3tOFfMA.png)|Used to make elemental stones and magic items!|
 |![Esper](https://imgur.com/9H95vZ8.png)|Esper. Rare byproduct from Mana 3% proc rate. This can be increased by skilled laborers skill level up to 5%. Used for Magic Items and [Elemental Turrets](https://github.com/JBurlison/Pandaros.Settlers/wiki/Machines!#machine-types)|
 |![Void](https://imgur.com/JNbQJfH.png)|Void. Rare byproduct from Elementium 3% proc rate. This can be increased by skilled laborers skill level up to 5%. Used for Magic Items and [Elemental Turrets](https://github.com/JBurlison/Pandaros.Settlers/wiki/Machines!#machine-types)|
-|![Fire Stone](https://imgur.com/1BStfxv.png)|Fire Stone. Harness the power of fire! Used as fuel for magical attacks and as a reagent for magic items.|
-|![Air Stone](https://imgur.com/PgbBClW.png)|Air Stone. Harness the power of air! Used as fuel for magical attacks and as a reagent for magic items.|
-|![Water Stone](https://imgur.com/mFdfwdr.png)|Water Stone. Harness the power of fire! Used as fuel for magical attacks and as a reagent for magic items.|
-|![Earth Stone](https://imgur.com/8xV7kp9.png)|Earth Stone. Harness the power of fire! Used as fuel for magical attacks and as a reagent for magic items.|
+|![Fire Stone](https://imgur.com/1BStfxv.png)|Fire Stone. Harness the power of fire! Used as fuel for magical attacks and as a reagent for magic items and [Elemental Turrets](https://github.com/JBurlison/Pandaros.Settlers/wiki/Machines!#machine-types).|
+|![Air Stone](https://imgur.com/PgbBClW.png)|Air Stone. Harness the power of air! Used as fuel for magical attacks and as a reagent for magic items and [Elemental Turrets](https://github.com/JBurlison/Pandaros.Settlers/wiki/Machines!#machine-types).|
+|![Water Stone](https://imgur.com/mFdfwdr.png)|Water Stone. Harness the power of fire! Used as fuel for magical attacks and as a reagent for magic items and [Elemental Turrets](https://github.com/JBurlison/Pandaros.Settlers/wiki/Machines!#machine-types).|
+|![Earth Stone](https://imgur.com/8xV7kp9.png)|Earth Stone. Harness the power of fire! Used as fuel for magical attacks and as a reagent for magic items and [Elemental Turrets](https://github.com/JBurlison/Pandaros.Settlers/wiki/Machines!#machine-types).|
