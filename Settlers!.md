@@ -13,4 +13,4 @@ Any colonist will become skilled after crafting a specific amount of items. That
 
 Colonists with no job, bed, fear from poor defenses and deaths due to recent zombie attacks or even the threat of running out of food will leave. You will need to keep them happy and safe. If a colonists leaves, he will take a % of your food or maybe even some items! It's a tough world out there, a persons gotta eat.
 
-To turn settlers off for your server, go to the [Configuration](https://github.com/JBurlison/Pandaros.Settlers/wiki/Configuration-File] and set "SettlersEnabled" to false. If you also want it so the player cannot enable them, set "MaxSettlersToggle" to 0.
+To turn settlers off for your server, go to the [Configuration](https://github.com/JBurlison/Pandaros.Settlers/wiki/Configuration-File) and set "SettlersEnabled" to false. If you also want it so the player cannot enable them, set "MaxSettlersToggle" to 0.
