@@ -5,11 +5,23 @@
 * Additional Banners (Up to 20!)
 * Armorsmithing
 * Swordsmithing
-* Knight Patrols
-* Machinery
+* [Apothecaries](https://github.com/JBurlison/Pandaros.Settlers/wiki/Apothecary!)
+  * Advanced Apothecary
+* [Knight Patrols](https://github.com/JBurlison/Pandaros.Settlers/wiki/Knights!)
+* [Builders Wand](https://github.com/JBurlison/Pandaros.Settlers/wiki/Builders-Wand!)
+  * Better Builders Wand
+* Increased colony discovery rate by [Settlers](https://github.com/JBurlison/Pandaros.Settlers/wiki/Settlers!)
+* Increased Maximum possible [Settlers](https://github.com/JBurlison/Pandaros.Settlers/wiki/Settlers!) when your colony is discovered
+* Increased Minimum possible [Settlers](https://github.com/JBurlison/Pandaros.Settlers/wiki/Settlers!) when your colony is discovered
+* Skilled worker chance
+  * Number of skilled workers
+* [Mana](https://github.com/JBurlison/Pandaros.Settlers/wiki/Apothecary!)
+* [Elementium](https://github.com/JBurlison/Pandaros.Settlers/wiki/Apothecary!)
+* [Machinery](https://github.com/JBurlison/Pandaros.Settlers/wiki/Machines!)
   * Improved Durability
   * Improved Fuel Capacity
   * Increased Item Capacity
+  * Teleporters
 * Improved Weapons (up to 25% increased reload speed at level 5)
   * Slings
   * Bows
