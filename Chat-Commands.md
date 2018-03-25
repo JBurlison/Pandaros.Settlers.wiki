@@ -6,4 +6,4 @@ All chat commands available in Settlers!
 * [\difficulty](https://github.com/JBurlison/Pandaros.Settlers/wiki/Game-Difficulties!)
 * [\bosses [on|off]](https://github.com/JBurlison/Pandaros.Settlers/wiki/Bosses!)
 * \monsters [on|off] - Will turn monsters off or on. This will NOT stop bosses from spawning or stop monsters from spawning while a boss is active.
-* \settlers [on|off] - this can only be used a max of 3 times to prevent abuse. This is [configurable](https://github.com/JBurlison/Pandaros.Settlers/wiki/Configuration-File).
+* [\settlers](https://github.com/JBurlison/Pandaros.Settlers/wiki/Settlers!) [on|off] - this can only be used a max of 3 times to prevent abuse. This is [configurable](https://github.com/JBurlison/Pandaros.Settlers/wiki/Configuration-File).
