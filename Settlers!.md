@@ -11,6 +11,6 @@ Skilled workers have additional chance (up to 2%) to discover SUPER rare materia
 
 Any colonist will become skilled after crafting a specific amount of items. That number of items goes up as the colonists skill level goes up. The Max skill level is 2.5%. This will give super rare mats a 5.5% chance drop rate.
 
-Colonists with no job, bed, fear from poor defenses and deaths due to recent zombie attacks or even the threat of running out of food will leave. You will need to keep them happy and safe. If a colonists leaves, he will take a % of your food or maybe even some items! It's a tough world out there, a persons gotta eat.
+Colonists with no job, bed or the threat of running out of food will leave. You will need to keep them happy and safe. If a colonists leaves, he will take a % of your food or maybe even some items! It's a tough world out there, a persons gotta eat.
 
 To turn settlers off for your server, go to the [Configuration](https://github.com/JBurlison/Pandaros.Settlers/wiki/Configuration-File) and set "SettlersEnabled" to false. If you also want it so the player cannot enable them, set "MaxSettlersToggle" to 0.
