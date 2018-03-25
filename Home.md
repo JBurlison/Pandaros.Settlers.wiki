@@ -6,6 +6,7 @@ Welcome to the Pandaros.Settlers wiki!
 
 ## Features!
 * [Research!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Research!)
+* [Settlers!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Settlers!)
 * [Game Difficulties!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Game-Difficulties!)
 * [Builders Wand!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Builders-Wand!)
 * [Bosses!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Bosses!)
