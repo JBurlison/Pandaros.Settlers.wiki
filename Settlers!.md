@@ -1,6 +1,4 @@
-Settlers! They are back! Settlers will occasionally find your colony and settle there!
-
-Settlers will leave if there is not enough beds or jobs! Food use now increases as colony size goes up to simulate waste. Food use fluctuates depending on how hungry your colonists are!
+Settlers! They are back! Settlers will occasionally find your colony and settle there! Make sure you have plenty of food, jobs and beds available! This will help you attract more people.
 
 Settlers have a few new researches:
 * Increased colony discovery rate by settlers
