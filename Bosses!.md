@@ -17,4 +17,4 @@ Boss Icon:
 |Putrid Corpse|Deals damage to any colonist or player that comes within 20 blocks of him. Very deadly.|Earth|15% Physical|
 |Phase|Attacks against Phase have a 35% miss chance!|Water|20% Air|
 |Fallen Ranger|Has a ranged bow attack that deals moderate amounts of damage. Can shoot very far!|Earth|15% Physical|
-|Jack-b-Nimble|Jack is super quick! He moves so fast that even the most skilled guards have a 10% chance to miss him!|Air|20% fire|
+|Jack-b-Nimble|Jack is super quick! He moves so fast that even the most skilled guards have a 10% chance to miss him!|Air|20% Fire|
