@@ -1,0 +1,16 @@
+Settlers! They are back! Settlers will occasionally find your colony and settle there!
+
+Settlers will leave if there is not enough beds or jobs! Food use now increases as colony size goes up to simulate waste. Food use fluctuates depending on how hungry your colonists are!
+
+Settlers have a few new researches:
+* Increased colony discovery rate by settlers
+* Increased Maximum possible Settlers when your colony is discovered
+* Increased Minimum possible Settlers when your colony is discovered
+* Skilled worker chance
+* Number of skilled workers
+
+Skilled workers have additional chance (up to 2%) to discover SUPER rare materials when crafting specific [recipes](https://github.com/JBurlison/Pandaros.Settlers/wiki/Apothecary!). Most base drop rates of these rare mats are 3% with the possibility of gaining someone who is skilled for an up to additional 2%.
+
+Any colonist will become skilled after crafting a specific amount of items. That number of items goes up as the colonists skill level goes up. The Max skill level is 2.5%. This will give super rare mats a 5.5% chance drop rate.
+
+Colonists with no job, bed, fear from poor defenses and deaths due to recent zombie attacks or even the threat of running out of food will leave. You will need to keep them happy and safe. If a colonists leaves, he will take a % of your food or maybe even some items! It's a tough world out there, a persons gotta eat.
