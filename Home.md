@@ -1,5 +1,7 @@
 Welcome to the Pandaros.Settlers wiki!
 
+Note: Right clicking on a berry bush now gives you 2 berries to help you recover from a wipe of your colonists early game.
+
 * [Configuration!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Configuration-File)
 * [Chat Commands!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Chat-Commands)
 * [Damage Types Matrix](https://github.com/JBurlison/Pandaros.Settlers/wiki/Damage-Matrix)
