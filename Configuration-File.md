@@ -23,7 +23,7 @@ The command /settlersconfig will reload the configuration file.
 |MinColonistsCountForBosses|15|The minimum number of colonists required to get a boss spawn event| 
 |MaxSettlersToggle|3|Max number of times a player can turn settlers on or off. 0 to disable toggling of settlers|
 |SettlersEnabled|true|Settlers enabled true will make it so settlers are enabled by default when people join the server. false to disable settlers for people by default when they join the server.|
-|RecruitmentCostPercentOfFood|.10|The percentage of a players total food it costs to recruit a colonist after 10 while settlers are enabled. 10% by default.|
+|CompoundingFoodRecruitmentCost|5|a compounding 5 additional food per colonist bought. Example: the first colonist will cost 50, second 55, third 60, ect... This resets after 24 in game hours of not buying any colonists. A message will be displayed when it has reset.|
 |ColonistsRecruitment|true|When true allows players to recruit colonists while settlers are enabled. When false, disables the ability to buy colonists after 10 colonists have been recruited and settlers are enabled. If settlers are disabled, colonists will always be able to be recruited, ignoring this setting.|
 
 Note: Boss HP is based on number of colonists. See [Difficulties](https://github.com/JBurlison/Pandaros.Settlers/wiki/Game-Difficulties!)
