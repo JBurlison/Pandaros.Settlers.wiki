@@ -7,7 +7,7 @@ Settlers have a few new researches:
 * Skilled worker chance
 * Number of skilled workers
 
-Colonists can be recruited the traditional way at a very steep cost of 10% of your current food stockpile plus the base cost of 50. The additional cost is only applied when you have more than 10 colonists.
+Colonists can be recruited the traditional way at a very steep cost of 5 additional compounding cost per colonists you recruit plus the base cost of 50. The additional cost is only applied when you have more than 10 colonists. For Example, the first colonist will cost 50, second 55, third 60, ect... This resets after 24 in game hours of not buying any colonists. A message will be displayed when it has reset.
 
 Skilled workers have additional chance (up to 2%) to discover SUPER rare materials when crafting specific [recipes](https://github.com/JBurlison/Pandaros.Settlers/wiki/Apothecary!). Most base drop rates of these rare mats are 3% with the possibility of gaining someone who is skilled for an up to additional 2%.
 
