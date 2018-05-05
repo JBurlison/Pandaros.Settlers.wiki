@@ -1,4 +1,4 @@
-You can Extend the machinist job to look like anything you want really! For this we will use an animal farmer. The first step we need to do is create a class for our farmer.
+You can Extend the machinist job to look like anything you want really! For this example we will use an animal farmer. The first step we need to do is create a class for our farmer.
 
 
 ### Step 1
