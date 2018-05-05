@@ -46,6 +46,15 @@ That's it! You are ready to go! Settlers will scan each mod for the extension an
 * [Added New Bosses](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-New-Bosses)
 * [Extending the Machinist Job](https://github.com/JBurlison/Pandaros.Settlers/wiki/Extending-the-Machinist-Job-to-do-more-like-become-an-animal-farmer)
 
+### Other points of interest when extending Settlers!
+Here are some other features you can use that have plenty of public methods and utilities like creating configuration settings and adding new science and research!
+* [Logging](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/PandaLogger.cs)
+* [Chat](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/PandaChat.cs)
+* [Adding Science and Research](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Research/PandaResearch.cs)
+* [Colonists Settlers! Inventory](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Entities/SettlerInventory.cs)
+* [Configuration Class](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Configuration.cs)
+
+
 #### Special thanks to the following people:
 * Scarabol for the auto loader and colony empire work.
 * jjjjjjjack for the colony empire work.
