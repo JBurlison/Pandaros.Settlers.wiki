@@ -53,7 +53,7 @@ Here are some other features you can use that have plenty of public methods and 
 * [Adding Science and Research](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Research/PandaResearch.cs)
 * [Colonists Settlers! Inventory](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Entities/SettlerInventory.cs)
 * [Configuration Class](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Configuration.cs)
-
+* [Player State and Player Configuration](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Entities/PlayerState.cs)
 
 #### Special thanks to the following people:
 * Scarabol for the auto loader and colony empire work.
