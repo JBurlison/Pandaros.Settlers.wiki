@@ -22,6 +22,7 @@ Note: the checking of times MUST be done in the callbacks. The machine manager w
 |Property|Description|
 |---|---|
 |name|The name of the machine. must match the string identifier from the machine registration.|
+|MachineType|Machinists will only repair machines with the MachineType of MECHANICAL. Can be anything in case the maninist is extended into another class. See [here](https://github.com/JBurlison/Pandaros.Settlers/wiki/Extending-the-Machinist-Job-to-do-more-like-become-an-animal-farmer) for more information.|
 |itemIndex|The item index of the machine. This is gotten from the ItemTypesServer.ItemTypeRaw on the AfterAddingBaseTypes callback.|
 |RepairTime|Time in seconds it takes for the Machinist to repair the machine|
 |RefuelTime|Time in seconds it takes for the Machinist to refuel the machine|
