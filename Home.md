@@ -36,6 +36,15 @@ unzip into mods folder in `Steam\steamapps\common\Colony Survival\gamedata\mods\
 
 The mod should be in `\Steam\steamapps\common\Colony Survival\gamedata\mods\Pandaros\Settlers\`
 
+##  Mod Extensions
+To make a mod extension you must first create a C# mod project. You can find more information about how to do that [**Here!**](https://github.com/pipliz/ColonySurvival/wiki)
+
+Once you have your project, you need to reference the latest Pandaros.Settlers.dll.
+That's it! You are ready to go! Settlers will scan each mod for the extension and interface implementations and load them in as long as you have a valid Colony Survival mod.
+
+* [Adding New Machines](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-New-Machines)
+* [Added New Bosses](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-New-Bosses)
+ 
 #### Special thanks to the following people:
 * Scarabol for the auto loader and colony empire work.
 * jjjjjjjack for the colony empire work.
