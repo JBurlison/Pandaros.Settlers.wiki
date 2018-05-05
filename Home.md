@@ -44,7 +44,8 @@ That's it! You are ready to go! Settlers will scan each mod for the extension an
 
 * [Adding New Machines](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-New-Machines)
 * [Added New Bosses](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-New-Bosses)
- 
+* [Extending the Machinist Job](https://github.com/JBurlison/Pandaros.Settlers/wiki/Extending-the-Machinist-Job-to-do-more-like-become-an-animal-farmer)
+
 #### Special thanks to the following people:
 * Scarabol for the auto loader and colony empire work.
 * jjjjjjjack for the colony empire work.
