@@ -3,8 +3,8 @@
 * Decreased food waste
 * Increased Settler Health (All colonists, up to 50 at level 5)
 * Additional Banners (Up to 20!)
-* Armorsmithing
-* Swordsmithing
+* [Armorsmithing](https://github.com/JBurlison/Pandaros.Settlers/wiki/Armor!)
+* [Swordsmithing](https://github.com/JBurlison/Pandaros.Settlers/wiki/Weapons!)
 * [Apothecaries](https://github.com/JBurlison/Pandaros.Settlers/wiki/Apothecary!)
   * Advanced Apothecary
 * [Knight Patrols](https://github.com/JBurlison/Pandaros.Settlers/wiki/Knights!)
