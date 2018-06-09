@@ -24,7 +24,7 @@ Note: Right clicking on a berry bush now gives you 2 berries to help you recover
 * [Machinists!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Machinists!)
 * [Apothecary!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Apothecary!)
 
-For [/loot item names](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/localization/en-US/translation.json) they are under the types node!
+For [/loot item names](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/localization/en-US/en-US.json) they are under the types node!
 
 ## Auto Updater!
 The mod will check Github once an hour for an update. The server console will notify you when a restart is required to apply the update. You may also use the /settlersversion command in game to check if there is a update or if the server restart is required.
