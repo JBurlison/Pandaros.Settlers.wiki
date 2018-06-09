@@ -36,6 +36,8 @@ unzip into mods folder in `Steam\steamapps\common\Colony Survival\gamedata\mods\
 
 The mod should be in `\Steam\steamapps\common\Colony Survival\gamedata\mods\Pandaros\Settlers\`
 
+Alternatively, you can use the [Mod Manager](https://steamcommunity.com/app/366090/discussions/8/1700541698701730951/) 
+
 ##  Mod Extensions
 To make a mod extension you must first create a C# mod project. You can find more information about how to do that [**Here!**](https://github.com/pipliz/ColonySurvival/wiki)
 
