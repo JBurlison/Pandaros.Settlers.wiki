@@ -2,6 +2,8 @@ Bosses can be disabled with the chat command `/bosses [on|off]`
 
 All bosses will have the Boss icon above their heads! Bosses can spawn at ANY TIME. Bosses Spawn monsters with them even if monsters are off. They are NOT night time exclusive. Bosses will NOT spawn while you are offline. Bosses have elemental armor and are effected by different [damage types](https://github.com/JBurlison/Pandaros.Settlers/wiki/Damage-Matrix). Attacks on bosses also have a 5% dodge unless otherwise noted.
 
+If a boss cannot spawn because there is no path to your banner, a 15% food penalty will be deducted from your food. This will happen every time a boss is attempted to spawn.
+
 Boss Icon:
 
 ![boss](https://i.imgur.com/kbH3fec.png)
