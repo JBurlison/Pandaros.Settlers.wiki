@@ -17,7 +17,7 @@ See [Damage Matrix](https://github.com/JBurlison/Pandaros.Settlers/wiki/Damage-M
 |![Water Turret](https://imgur.com/ipEiIjC.png)|The Water Turret. 400 Water Damage and 100 Physical damage per shot.|
 |![Void Turret](https://imgur.com/vLJidSc.png)|The Void Turret. 400 Void Damage and 100 Physical damage per shot.|
 |![GateLever](https://imgur.com/O4XJTDa.png)|Gate Lever. Operates all gates within 20 blocks of it. The lever will need to be maintained about once per in game week by a machinist.|
-|![Gate](https://imgur.com/LczD3bD.png)|[Iron Gate](https://www.youtube.com/watch?v=3Ytj3hgl4rE). When within range of a lever, at night the gate will close and during the day the gate will open. The gate opens 2 spaces from the bottom regardless of how tall or wide it is. The gate must have 2 blocks above it empty, otherwise, it will destroy whatever is in these spots. Iron gates do not require a machinist.|
+|![Gate](https://imgur.com/LczD3bD.png)|[Iron Gate](https://www.youtube.com/watch?v=3Ytj3hgl4rE). When within range of a lever, at night the gate will close and during the day the gate will open. The gate opens 2 spaces from the bottom regardless of how tall or wide it is. The game must have 2 blocks above it empty, otherwise, it will destroy whatever is in these spots. Iron gates do not require a machinist.|
 |![Teleport Pad](https://imgur.com/YbrKzcF.png)| Teleporter Pads. Place 2 to link them. It's that simple! Pick one up and the other will be picked up too! Needs a Machinist to maintain at least one side. Teleporters may only be used once every 30 seconds!|
 
 ![Machines](https://imgur.com/MP3OW2G.png)
