@@ -49,7 +49,7 @@ public class MachinistRecipe : ICSRecipe
         public CraftPriority defaultPriority => CraftPriority.Medium;
         public bool isOptional => false;
         public int defaultLimit => 2;
-        public string Job => "AnimalDudeJob";
+        public string Job => "crafter";
     }
 ```
 
