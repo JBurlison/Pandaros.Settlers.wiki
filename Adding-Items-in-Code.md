@@ -31,3 +31,25 @@ ItemRarity serves no function in game, it is merely adds tool tip text to displa
     }
 ```
 ### StaticItem
+The static item property will keep an item in the stockpile at all times. If you die or lose it in any way, settlers will put it back in the stockpile. This is useful for items such as menu items and tools.
+
+It has a name (i usually just make this the item name.) Required science key (it will appear after this science is researched) and required permission for the permission manager, so only if the colony owner has a specific permission, they will get the item.
+```csharp
+        public class StaticItem
+        {
+            public string Name { get; set; }
+            public string RequiredScience { get; set; }
+            public string RequiredPermission { get; set; }
+        }
+```
+
+### OpenMenuSettings
+The open menu settings allows the item to open a [Wiki](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-in-game-Help-menu-for-your-mod-through-JSON) Only the UIURL and the item name are required.
+```csharp
+    public class OpenMenuSettings
+    {
+        public string UIUrl { get; set; }
+        public Shared.PlayerClickedData.EClickType ActivateClickType { get; set; } = Shared.PlayerClickedData.EClickType.Right;
+        public string ItemName { get; set; }
+    }
+```
