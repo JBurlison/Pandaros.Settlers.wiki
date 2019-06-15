@@ -53,6 +53,7 @@ That's it! You are ready to go! Settlers will scan each mod for the extension an
 * [Adding Functioning Doors](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Functioning-doors-to-JSON)
 * [Adding Ore Layers](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Ore-Layers)
 * [Adding Magic Items, Armor and Weapons](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Magic-Items,-Armor-and-Weapons)
+* [Help Menu/In Game Wiki](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-in-game-Help-menu-for-your-mod-through-JSON)
 
 ### Other points of interest when extending Settlers!
 Here are some other features you can use that have plenty of public methods and utilities like creating configuration settings and adding new science and research!
