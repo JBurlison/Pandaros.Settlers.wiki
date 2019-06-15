@@ -46,7 +46,6 @@ These are common properties between Weapons, armor and player magic items.
 |MissChance|float|0.05|Determines the chance to be missed by an attack. If a zombie attacks a player/colonist with this armor on with  the given example, it will have a 5% chance to miss|
 |ElementalArmor|DamageType|Physical|Applicable values are are Physical, Earth, Air, Fire, Water, Void. Gives the item this resistance. Damage is calculated for each piece of armor that a player/colonist is wearing and averages the total taken/reduced vs a specific damage type in the [Damage Matrix](https://github.com/JBurlison/Pandaros.Settlers/wiki/Damage-Matrix)|
 |AdditionalResistance|Dictionary<DamageType,float>|{ "Physical": 0.10 }|Applicable damage types are Physical, Earth, Air, Fire, Water, Void. Applies a flat damage reduction after armor and resistances are applied. in this example, its a 10% damage reduction. All default colony survival zombies do physical damage.|
-|IsMagical|bool|true|This should be set to true when creating any Settlers Magic items/weapons/armor for the player to wear|
 |Skilled|float|0.03|Luck determines chance to deal 2x damage for guards and on crafters, chance to proc rare items such as [Esper](https://github.com/JBurlison/Pandaros.Settlers/wiki/Apothecary!), on gathering professions it adds a chance to gather one extra item.|
 |HPTickRegen|float|5|Health regen every 5 seconds|
 
@@ -55,7 +54,7 @@ Magic weapons are for players. These are all melee.
 
 |Property|Type|Example Value|Description|
 |---|---|---|---|
-|WepDurability|int|500|Denotes how many hits you can make with a weapon|
+|WepDurability|int|500|Denotes how many hits you can make with a weapon before it breaks.|
 
 ### Magic Armor Properties
 Magic Armors are for players and colonists.
@@ -65,3 +64,19 @@ Magic Armors are for players and colonists.
 |Slot|Enum|Helm|Applicable values: Shield, Helm, Chest, Gloves, Legs, Boots. Damage reduction is also calculated in this order.|
 |ArmorRating|float|0.35|Damage Reduction value. Each piece of armor is evaluated separately. in this example 35%. If you where hit for 200 damage and you had this helm, 5% from gloves and 40% from shield, it would calculate: Shield: 80 damage reduced: 120 incoming damage. Helm:   42 damage reduced: 78 incoming damage. Gloves: 4 damage reduced: 74 incoming damage.|
 |Durability|int|200|How many hits armor can take before breaking|
+
+### Player Magic Items
+A player magic item has to be research to get. Every research complete will give the player another slot to hold another player magic item. These cannot be worn by colonists. They provide special player only boosts.
+Float values can be made negative to reduce values.
+
+|Property|Type|Example Value|Description|
+|---|---|---|---|
+|IsMagical|bool|true|This should be set to true when creating any Settlers Magic item for the player to wear|
+|MovementSpeed|float|1|Provides extra movement speed to the player (base 5, crouch 2, sprint is 7) only effect base|
+|JumpPower|float|1|Allows the player to jump higher (base 6.5)|
+|FlySpeed|float|1|When flight is enabled, allows the player to fly faster (base 8, sprint is 12)|
+|LightRange|float|5|Number of blocks add to the players light range. base 16)|
+|LightColor|string|#FF5733|[Hex HTML color](https://htmlcolorcodes.com/)|
+|FallDamage|float|-2|Reduces/adds base fall damage (base fall damage is 15)|
+|FallDamagePerUnit|float|-1|Reduces/adds base fall damage per unit fell (base is 5)|
+|BuildDistance|float|1|Adds to base build distance (base is 5)|
