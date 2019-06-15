@@ -46,7 +46,7 @@ These are common properties between Weapons, armor and player magic items.
 |MissChance|float|0.05|Determines the chance to be missed by an attack. If a zombie attacks a player/colonist with this armor on with  the given example, it will have a 5% chance to miss|
 |ElementalArmor|DamageType|Physical|Applicable values are are Physical, Earth, Air, Fire, Water, Void. Gives the item this resistance. Damage is calculated for each piece of armor that a player/colonist is wearing and averages the total taken/reduced vs a specific damage type in the [Damage Matrix](https://github.com/JBurlison/Pandaros.Settlers/wiki/Damage-Matrix)|
 |AdditionalResistance|Dictionary<DamageType,float>|{ "Physical": 0.10 }|Applicable damage types are Physical, Earth, Air, Fire, Water, Void. Applies a flat damage reduction after armor and resistances are applied. in this example, its a 10% damage reduction. All default colony survival zombies do physical damage.|
-|Skilled|float|0.03|Luck determines chance to deal 2x damage for guards and on crafters, chance to proc rare items such as [Esper](https://github.com/JBurlison/Pandaros.Settlers/wiki/Apothecary!), on gathering professions it adds a chance to gather one extra item.|
+|Skilled|float|0.03|Skilled determines chance to deal 2x damage for guards and on crafters, chance to proc rare items such as [Esper](https://github.com/JBurlison/Pandaros.Settlers/wiki/Apothecary!), on gathering professions it adds a chance to gather one extra item.|
 |HPTickRegen|float|5|Health regen every 5 seconds|
 
 ### Magic Weapon Properties
