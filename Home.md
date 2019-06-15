@@ -47,6 +47,7 @@ That's it! You are ready to go! Settlers will scan each mod for the extension an
 * [Extending the Roaming Job (Machinists type)](https://github.com/JBurlison/Pandaros.Settlers/wiki/Extending-the-Machinist-Job-to-do-more-like-become-an-animal-farmer)
 * [Adding New Roaming Job Objectives](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-New-Roaming-Job-Objectives)
 * [Added New Bosses](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-New-Bosses)
+* [Adding Items, Armor and Weapons in code](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Items-in-Code)
 
 ### JSON only Extensions
 * [Adding Functioning Doors](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Functioning-doors-to-JSON)
@@ -61,4 +62,4 @@ Here are some other features you can use that have plenty of public methods and 
 * [Colonists Settlers! Inventory](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Entities/SettlerInventory.cs)
 * [Configuration Class](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Configuration.cs) - Similar to logging created a static class around the CSModConfiguration class to handle all of settlers configuration.
 * [Player State and Player Configuration](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Entities/PlayerState.cs)
-
+* [Static Items](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Items/StaticItems.cs) [See here for static Items](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Items-in-Code)
