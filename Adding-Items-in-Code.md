@@ -1,5 +1,5 @@
 # Basic Items
-To adding items in code is very simple. Just inherit from the CSType class and override the properties you wish to implement. Don't worry about registering the item or anything, Settlers uses reflection to find all items by inheritance and will handle all the registering for you.
+To adding items in code is very simple. Just inherit from the CSType class and override the properties you wish to implement. Don't worry about registering the item or anything, Settlers uses reflection to find all items by inheritance and will handle all the registering for you. See [JSON Code samples](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Magic-Items,-Armor-and-Weapons) for detailed property information.
 
 ```csharp
     public class Adamantine : CSType
