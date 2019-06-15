@@ -1,0 +1,1 @@
+Adding a wiki menu starts at creating a item to open it.
