@@ -47,7 +47,11 @@ That's it! You are ready to go! Settlers will scan each mod for the extension an
 * [Extending the Roaming Job (Machinists type)](https://github.com/JBurlison/Pandaros.Settlers/wiki/Extending-the-Machinist-Job-to-do-more-like-become-an-animal-farmer)
 * [Adding New Roaming Job Objectives](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-New-Roaming-Job-Objectives)
 * [Added New Bosses](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-New-Bosses)
+
+### JSON only Extensions
 * [Adding Functioning Doors](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Functioning-doors-to-JSON)
+* [Adding Ore Layers](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Ore-Layers)
+* [Adding Magic Items, Armor and Weapons](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Magic-Items,-Armor-and-Weapons)
 
 ### Other points of interest when extending Settlers!
 Here are some other features you can use that have plenty of public methods and utilities like creating configuration settings and adding new science and research!
