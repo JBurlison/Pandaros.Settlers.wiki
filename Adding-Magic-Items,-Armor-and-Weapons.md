@@ -1,6 +1,13 @@
-
+Items loaded through the Settlers Items jsons can accept any properties that are in the types.json. This tutorial will not include any details about the fields that already exist in colony survival items.
 
 ### Step 1
+Create a separate JSON file for your settlers items. Do not put them in the same json that you load colony survival items through. Although, the Settlers mod items json files can load base game items also and is not restricted to magic items, Armor and weapons. The loader loads depending on the properties. Load order is:
+
+Checks for Durability property, if its present it will load the item as Armor.
+Checks for the WepDurability property, if its present it will load the item as a weapon.
+Checks for the IsMagical property, if its present it will load the item as a player magic item.
+then if none of these are present, loads as a [CSItem](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Items/CSType.cs)
+
 ```json
 {
   "Pandaros.Settlers.SkilledSword2": {
@@ -17,3 +24,44 @@
   }
 }
 ```
+
+### Step 2
+Add your settlers items json to your modinfo.
+```json
+      "Pandaros.Settlers.jsonFiles": [
+      {
+        "fileType": "Pandaros.Settlers.CSItems",
+        "relativePath": "SettlersItems.json"
+      },
+      ]
+```
+
+### Magic Item Properties
+These are common properties between Weapons, armor and player magic items.
+
+|Property|Type|Example Value|Description|
+|---|---|---|---|
+|Luck|float|0.03|Luck is used for [loot tables](https://github.com/JBurlison/Pandaros.Settlers/wiki/Loot-Tables) more luck means better chance at better loot|
+|Damage|Dictionary<DamageType,float>|{ "Physical": 500.0 }|Applicable damage types are Physical, Earth, Air, Fire, Water, Void. You can have one of each in the {} along with an assigned damage value for each. Damage is applied to guards and call to arms guards only. [See DamageMatrix](https://github.com/JBurlison/Pandaros.Settlers/wiki/Damage-Matrix)|
+|MissChance|float|0.05|Determines the chance to be missed by an attack. If a zombie attacks a player/colonist with this armor on with  the given example, it will have a 5% chance to miss|
+|ElementalArmor|DamageType|Physical|Applicable values are are Physical, Earth, Air, Fire, Water, Void. Gives the item this resistance. Damage is calculated for each piece of armor that a player/colonist is wearing and averages the total taken/reduced vs a specific damage type in the [Damage Matrix](https://github.com/JBurlison/Pandaros.Settlers/wiki/Damage-Matrix)|
+|AdditionalResistance|Dictionary<DamageType,float>|{ "Physical": 0.10 }|Applicable damage types are Physical, Earth, Air, Fire, Water, Void. Applies a flat damage reduction after armor and resistances are applied. in this example, its a 10% damage reduction. All default colony survival zombies do physical damage.|
+|IsMagical|bool|true|This should be set to true when creating any Settlers Magic items/weapons/armor for the player to wear|
+|Skilled|float|0.03|Luck determines chance to deal 2x damage for guards and on crafters, chance to proc rare items such as [Esper](https://github.com/JBurlison/Pandaros.Settlers/wiki/Apothecary!), on gathering professions it adds a chance to gather one extra item.|
+|HPTickRegen|float|5|Health regen every 5 seconds|
+
+### Magic Weapon Properties
+Magic weapons are for players. These are all melee.
+
+|Property|Type|Example Value|Description|
+|---|---|---|---|
+|WepDurability|int|500|Denotes how many hits you can make with a weapon|
+
+### Magic Armor Properties
+Magic Armors are for players and colonists.
+
+|Property|Type|Example Value|Description|
+|---|---|---|---|
+|Slot|Enum|Helm|Applicable values: Shield, Helm, Chest, Gloves, Legs, Boots. Damage reduction is also calculated in this order.|
+|ArmorRating|float|0.35|Damage Reduction value. Each piece of armor is evaluated separately. in this example 35%. If you where hit for 200 damage and you had this helm, 5% from gloves and 40% from shield, it would calculate: Shield: 80 damage reduced: 120 incoming damage. Helm:   42 damage reduced: 78 incoming damage. Gloves: 4 damage reduced: 74 incoming damage.|
+|Durability|int|200|How many hits armor can take before breaking|
