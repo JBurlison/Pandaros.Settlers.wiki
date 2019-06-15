@@ -44,9 +44,9 @@ To make a mod extension you must first create a C# mod project. You can find mor
 Once you have your project, you need to reference the latest Pandaros.Settlers.dll.
 That's it! You are ready to go! Settlers will scan each mod for the extension and interface implementations and load them in as long as you have a valid Colony Survival mod.
 
+* [Extending the Roaming Job (Machinists type)](https://github.com/JBurlison/Pandaros.Settlers/wiki/Extending-the-Machinist-Job-to-do-more-like-become-an-animal-farmer)
 * [Adding New Roaming Job Objectives](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-New-Roaming-Job-Objectives)
 * [Added New Bosses](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-New-Bosses)
-* [Extending the Roaming Job (Machinists type)](https://github.com/JBurlison/Pandaros.Settlers/wiki/Extending-the-Machinist-Job-to-do-more-like-become-an-animal-farmer)
 * [Adding Functioning Doors](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Functioning-doors-to-JSON)
 
 ### Other points of interest when extending Settlers!
