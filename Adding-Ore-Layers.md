@@ -22,7 +22,7 @@ Create a minable type in your types.json
 ```
 
 ### Step 2
-Create a ores json name this file whatever you want. ores.json is fine.
+Create a ores json. Name this file whatever you want. ores.json is fine.
 Chance is a percentage, 1-100.
 ```json
 [
