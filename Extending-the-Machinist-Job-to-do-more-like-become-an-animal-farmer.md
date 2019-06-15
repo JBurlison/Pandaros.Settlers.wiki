@@ -154,4 +154,20 @@ Side Note: Adding status'. A status can be added with a new item:
 ```
 
 ### Step 6
+Register the job with colony survivals entity manager
+```csharp
+        [ModLoader.ModCallback(ModLoader.EModCallbackType.AfterItemTypesDefined, NAMESPACE + ".AnimalDude")]
+        [ModLoader.ModCallbackProvidesFor("create_savemanager")]
+        public static void AfterDefiningNPCTypes()
+        {
+            ServerManager.BlockEntityCallbacks.RegisterEntityManager(
+                new BlockJobManager<AnimalDude>(
+                    new AnimalGuySettings(),
+                    (setting, pos, type, bytedata) => new AnimalDude(setting, pos, type, bytedata),
+                    (setting, pos, type, colony) => new AnimalDude(setting, pos, type, colony)
+                )
+            );
+```
+
+### Step 7
 Use the [adding objectives](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-New-Roaming-Job-Objectives) page to create your farm and make sure you set your ObjectiveCategory types up properly so your farmer knows to go to them!
