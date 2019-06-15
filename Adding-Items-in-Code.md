@@ -53,3 +53,14 @@ The open menu settings allows the item to open a [Wiki](https://github.com/JBurl
         public string ItemName { get; set; }
     }
 ```
+
+### Magical Armor
+To create magical armor inherit IArmor and PlayerMagicItem OR MagicArmor.
+
+Example Use: https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Items/Armor/Magical/BootsOfFalling.cs
+
+### Magical Weapons
+To create magical armor inherit IWeapon and PlayerMagicItem OR MagicWeapon.
+
+### Magic Items
+To create magic items inherit CSType and IPlayerMagicItem OR PlayerMagicItem. ensure IsMagical = true
