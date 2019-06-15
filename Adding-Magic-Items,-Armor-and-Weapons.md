@@ -51,14 +51,44 @@ These are common properties between Weapons, armor and player magic items.
 
 ### Magic Weapon Properties
 Magic weapons are for players. These are all melee.
-
+```json
+{
+  "Pandaros.Settlers.SkilledSword2": {
+    "Name": "Pandaros.Settlers.SkilledSword2",
+    "isPlaceable": false,
+    "categories": [ "weapon", "MagicItem" ],
+    "icon": "./icons/SkilledSword2.png",
+    "WepDurability": 2000,
+    "Luck": 0.03,
+    "Skilled": 0.03,
+    "Damage": { "Physical": 500.0 },
+    "IsMagical": true,
+    "Rarity": 0
+  }
+}
+```
 |Property|Type|Example Value|Description|
 |---|---|---|---|
 |WepDurability|int|500|Denotes how many hits you can make with a weapon before it breaks.|
 
 ### Magic Armor Properties
 Magic Armors are for players and colonists.
-
+```json
+{
+  "Pandaros.Settlers.SkilledShield": {
+    "Name": "Pandaros.Settlers.SkilledShield",
+    "isPlaceable": false,
+    "categories": [ "armor", "MagicItem" ],
+    "icon": "./icons/SkilledShield.png",
+    "IsMagical": true,
+    "Skilled": 0.01,
+    "ArmorRating": 0.13,
+    "Durability": 250,
+    "Slot": 5,
+    "Rarity": 0
+  }
+}
+```
 |Property|Type|Example Value|Description|
 |---|---|---|---|
 |Slot|Enum|Helm|Applicable values: Shield, Helm, Chest, Gloves, Legs, Boots. Damage reduction is also calculated in this order.|
@@ -68,7 +98,16 @@ Magic Armors are for players and colonists.
 ### Player Magic Items
 A player magic item has to be research to get. Every research complete will give the player another slot to hold another player magic item. These cannot be worn by colonists. They provide special player only boosts.
 Float values can be made negative to reduce values.
-
+```json
+ "Pandaros.Settlers.RedLantern": {
+    "Name": "Pandaros.Settlers.RedLantern",
+    "isPlaceable": false,
+    "categories": [ "Lantern" ],
+    "icon": "./icons/RedLantern.png",
+    "LightRange": 6,
+    "LightColor": "#FF5733"
+  }
+```
 |Property|Type|Example Value|Description|
 |---|---|---|---|
 |IsMagical|bool|true|This should be set to true when creating any Settlers Magic item for the player to wear|
