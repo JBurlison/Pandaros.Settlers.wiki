@@ -48,6 +48,7 @@ That's it! You are ready to go! Settlers will scan each mod for the extension an
 * [Adding New Roaming Job Objectives](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-New-Roaming-Job-Objectives)
 * [Added New Bosses](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-New-Bosses)
 * [Adding Items, Armor and Weapons in code](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Items-in-Code)
+* [Multi-Tier Science](https://github.com/JBurlison/Pandaros.Settlers/wiki/Multi-Tier-Science)
 
 ### JSON only Extensions
 * [Adding Functioning Doors](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Functioning-doors-to-JSON)
