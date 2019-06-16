@@ -1,4 +1,4 @@
-Settlers allows you to implement a single interface to create a single science with multiple levels. You can implement the [IPandaResearch](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Research/IPandaResearch.cs) interface and Settlers will find and install the science automatically throuh its loader.
+Settlers allows you to implement a single interface to create a single science with multiple levels. You can implement the [IPandaResearch](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Research/IPandaResearch.cs) interface and Settlers will find and install the science automatically throuh its loader. Alternatively you can inherit from [PandaResearch](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Research/PandaResearch.cs) and override properties.
 
 Each dictionary key in the interface is the level that key is applicable to. Level 0 may be added as a default value. For example if you have a 5 level science you may add level 0, 2 and 5 to a dictionary and level 0 values will be used in place of 1, 3 and 4.
 
