@@ -36,6 +36,32 @@ Add your settlers items json to your modinfo.
       ]
 ```
 
+### Connected Blocks
+Like other items in Settlers, connected blocks have to be defined in your Settlers Items json. Connected blocks allow blocks to work similar to how redstone, fences and tracks work in minecraft. To make any block a connected block add the ConnectedBlock property to the item.
+
+```json
+"ConnectedBlock": {
+    "BlockType": "SomeFence",
+    "Connections": [
+        "Xp",
+        "Xn"
+    ]
+}
+```
+
+|Connections|Description|
+|---|---|
+|Xp|There is an available connection on the X+ side of the block|
+|Xn|There is an available connection on the X- side of the block|
+|Yp|There is an available connection on the Y+ side of the block|
+|Yn|There is an available connection on the Y- side of the block|
+|Zp|There is an available connection on the Z+ side of the block|
+|Zn|There is an available connection on the Z- side of the block|
+
+The connections are unique per BlockType. For example, I had a fence I could have Xp, Xn as a straight fence left to right, another straight Zp, Zn as back to front and all the corner connections Yp, Zn and Xn, Zn ect ect... But I cannot make a second straight fence item with Xp, Xn as Connections as this connection type has already been taken in the Block Type.
+
+Once you have your pieces declared ensure your onRemove is always your base fence type because the system will automatically replace any with the connections you define so there is no need to add a recipie for all the pieces of your fence. Tip, Dont add categories to these either so that cannot be looted via the lootall command.
+
 ### Magic Item Properties
 These are common properties between Weapons, armor and player magic items.
 
