@@ -67,7 +67,7 @@ Next is registering the block as a roaming job objective. We will go over action
 ```csharp
     public class MinerRegister : IRoamingJobObjective
     {
-        public string name => "Miner";
+        public string name => GameLoader.NAMESPACE + ".Miner";
         public float WorkTime => 4;
         public ItemId ItemIndex => ItemId.GetItemId(GameLoader.NAMESPACE + ".Miner");
         public Dictionary<string, IRoamingJobObjectiveAction> ActionCallbacks { get; } = new Dictionary<string, IRoamingJobObjectiveAction>()
