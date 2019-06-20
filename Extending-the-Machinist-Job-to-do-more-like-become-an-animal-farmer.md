@@ -66,7 +66,7 @@ Create the job settings:
         {
             NPCType.AddSettings(new NPCTypeStandardSettings
             {
-                keyName = "AnimalDude",
+                keyName = "MyDomain.AnimalDude",
                 printName = "AnimalDude",
                 maskColor1 = new Color32(242, 132, 29, 255),
                 type = NPCTypeID.GetNextID(),
