@@ -59,7 +59,7 @@ Like other items in Settlers, connected blocks have to be defined in your Settle
 |---|---|---|---|
 |+|XpZp|Xp|XpZn|
 |X0|Zp|N/A|Zn|
-|-|XnZp|Xn||
+|-|XnZp|Xn|XnZn|
 ### Y-
 |Y-|+|Z|-|
 |---|---|---|---|
