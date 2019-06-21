@@ -48,15 +48,24 @@ Like other items in Settlers, connected blocks have to be defined in your Settle
     ]
 }
 ```
-
-|Connections|Description|
-|---|---|
-|Xp|There is an available connection on the X+ side of the block|
-|Xn|There is an available connection on the X- side of the block|
-|Yp|There is an available connection on the Y+ side of the block|
-|Yn|There is an available connection on the Y- side of the block|
-|Zp|There is an available connection on the Z+ side of the block|
-|Zn|There is an available connection on the Z- side of the block|
+### Y+
+|Y+|+|Z0|-|
+|---|---|---|---|
+|+|XpZpYp|XpYp|XpZnYp|
+|X|ZpYp|Yp|ZnYp|
+|-|XnZpYp|XnYp|XnZmYp|
+### Y0
+|Y0|+|Z0|-|
+|---|---|---|---|
+|+|XpZp|Xp|XpZn|
+|X0|Zp|N/A|Zn|
+|-|XnZp|Xn||
+### Y-
+|Y-|+|Z|-|
+|---|---|---|---|
+|+|XpZpYn|XpYn|XpZnYn|
+|X|ZpYn|Yn|ZnYn|
+|-|XnZpYn|XnYn|XnZmYn|
 
 The connections are unique per BlockType. For example, I had a fence I could have Xp, Xn as a straight fence left to right, another straight Zp, Zn as back to front and all the corner connections Yp, Zn and Xn, Zn ect ect... But I cannot make a second straight fence item with Xp, Xn as Connections as this connection type has already been taken in the Block Type.
 
