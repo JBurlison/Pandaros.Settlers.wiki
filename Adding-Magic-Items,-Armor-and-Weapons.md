@@ -67,6 +67,18 @@ Like other items in Settlers, connected blocks have to be defined in your Settle
 |X|ZpYn|Yn|ZnYn|
 |-|XnZpYn|XnYn|XnZnYn|
 
+### Basic Y
+![](https://imgur.com/Tj6ik07.png)
+
+### Y Positive
+![](https://imgur.com/sCfq5fR.png)
+
+### Y Zero
+![](https://imgur.com/qrY1oqx.png)
+
+### Y Negative
+![](https://imgur.com/CTajP1S.png)
+
 The connections are unique per BlockType. For example, I had a fence I could have Xp, Xn as a straight fence left to right, another straight Zp, Zn as back to front and all the corner connections Yp, Zn and Xn, Zn ect ect... But I cannot make a second straight fence item with Xp, Xn as Connections as this connection type has already been taken in the Block Type.
 
 Once you have your pieces declared ensure your onRemove is always your base fence type because the system will automatically replace any with the connections you define so there is no need to add a recipie for all the pieces of your fence. Tip, Dont add categories to these either so that cannot be looted via the lootall command.
