@@ -51,21 +51,21 @@ Like other items in Settlers, connected blocks have to be defined in your Settle
 ### Y+
 |Y+|+|Z0|-|
 |---|---|---|---|
-|+|XpZpYp|XpYp|XpZnYp|
+|+|XpZpYp(Not Supported)|XpYp|XpZnYp(Not Supported)|
 |X|ZpYp|Yp|ZnYp|
-|-|XnZpYp|XnYp|XnZnYp|
+|-|XnZpYp(Not Supported)|XnYp|XnZnYp(Not Supported)|
 ### Y0
 |Y0|+|Z0|-|
 |---|---|---|---|
-|+|XpZp|Xp|XpZn|
+|+|XpZp(Not Supported)|Xp|XpZn(Not Supported)|
 |X0|Zp|N/A|Zn|
-|-|XnZp|Xn|XnZn|
+|-|XnZp(Not Supported)|Xn|XnZn(Not Supported)|
 ### Y-
 |Y-|+|Z|-|
 |---|---|---|---|
-|+|XpZpYn|XpYn|XpZnYn|
+|+|XpZpYn(Not Supported)|XpYn|XpZnYn(Not Supported)|
 |X|ZpYn|Yn|ZnYn|
-|-|XnZpYn|XnYn|XnZnYn|
+|-|XnZpYn(Not Supported)|XnYn|XnZnYn(Not Supported)|
 
 ### Basic Y
 ![](https://imgur.com/Tj6ik07.png)
