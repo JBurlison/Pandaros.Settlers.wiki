@@ -185,7 +185,9 @@ this example shows a 2 column 2 row table.
 
 Menu Configurations: 
 [Menu Configurations](https://github.com/JBurlison/Pandaros.Settlers/tree/master/Pandaros.Settlers/Pandaros.Settlers/Help/Menus)
+
 Mod Info: 
 [Mod Info](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/modInfo.json#L12)
+
 Localization: 
 [Localization](https://github.com/JBurlison/Pandaros.Settlers/tree/master/Pandaros.Settlers/Pandaros.Settlers/localization/en-US/help)
