@@ -35,5 +35,12 @@ Note: Boss HP is based on number of colonists. See [Difficulties](https://github
 |FoodMultiplier|A float based food multiplier. Makes colonists eat more food. 1.25 for example would be 125%|
 |MachineThreashHold|The threashhold for machines repair/refuel and reload. It will add this number to the default threshold of 1.00 (100%). The higher the threshold the less often machines need to be maintained. a negative number will make machines need to be maintained more often.|
 |MonsterDamageReduction|A float based flat damage reduction for all monsters. 0.35 for example would be 35% reduction|
-|MonsterDamage|A flat damage increase to monster attacks.|
-
+|ZombieQueenTargetTeleportHp|Max HP the zombie queen will teleport|
+|BossHPPerColonist|A flat hp increase to per colonist in the colony.|
+|ZombieQueenTargetTeleportCooldownSeconds|Cooldown seconds between zombie queen teleport.|
+|AdditionalChance|A flat damage increase to monster attacks.|
+|TimeUnhappyAfterColonistDeathSeconds|How many seconds colonists will be unhappy for after UnhappinessPerColonistDeath.|
+|UnhappinessPerColonistDeath|A flat damage happiness decrease per colonist death.|
+|UnhappyGuardsMultiplyRate|Number to multiply the guard slow by 5% min 25% max guard slow multiplied by this number.|
+|MonsterHPPerColonist|A flat hp increase to per colonist in the colony.|
+|UnhappyColonistsBought|A flat happiness decrease for each colonist bought.|
