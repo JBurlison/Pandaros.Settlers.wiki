@@ -16,6 +16,15 @@
 * Skilled worker chance
   * Number of skilled workers
 * [Mana](https://github.com/JBurlison/Pandaros.Settlers/wiki/Apothecary!)
+  * Sorcerer - creates magic items
+      * Skill Equipment +1
+      * Skill Equipment +2
+      * Max Magic Items 1
+      * Max Magic Items 2
+  * Artificer - Maintains Magical Machines that run on mana.
+      * Improved Mana Capacity
+      * Improved Monorail Train Distance
+      * Improved Propulsion Platform Speed
 * [Elementium](https://github.com/JBurlison/Pandaros.Settlers/wiki/Apothecary!)
 * [Machinery](https://github.com/JBurlison/Pandaros.Settlers/wiki/Machines!)
   * Improved Durability
@@ -29,3 +38,5 @@
   * Matchlockgun
 * Job Training for most crafting jobs (25% reduction at 5)
   * Master of all! (End game research for an additional 30% reduction at 10)
+* Backpack
+* Architect
