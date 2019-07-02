@@ -183,6 +183,6 @@ this example shows a 2 column 2 row table.
 
 ## Settlers Examples
 
-Menu Configurations: [https://github.com/JBurlison/Pandaros.Settlers/tree/master/Pandaros.Settlers/Pandaros.Settlers/Help/Menus](https://github.com/JBurlison/Pandaros.Settlers/tree/master/Pandaros.Settlers/Pandaros.Settlers/Help/Menus)
-Mod Info: [https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/modInfo.json#L12](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/modInfo.json#L12)
-Localization: [https://github.com/JBurlison/Pandaros.Settlers/tree/master/Pandaros.Settlers/Pandaros.Settlers/localization/en-US/help](https://github.com/JBurlison/Pandaros.Settlers/tree/master/Pandaros.Settlers/Pandaros.Settlers/localization/en-US/help)
+Menu Configurations: [Menu Configurations](https://github.com/JBurlison/Pandaros.Settlers/tree/master/Pandaros.Settlers/Pandaros.Settlers/Help/Menus)
+Mod Info: [Mod Info](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/modInfo.json#L12)
+Localization: [Localization](https://github.com/JBurlison/Pandaros.Settlers/tree/master/Pandaros.Settlers/Pandaros.Settlers/localization/en-US/help)
