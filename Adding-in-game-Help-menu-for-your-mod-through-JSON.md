@@ -97,6 +97,7 @@ The items array, are displayed in the order you place them. There are a lot of d
 
 ### jobrecipies
 Lists out all a jobs recipes. Researched or not.
+
 |Parameters|Optional|Default|Description|
 |---|---|---|---|
 |job|No|N/A|Name of the job to list recipes for|
@@ -104,6 +105,7 @@ Lists out all a jobs recipes. Researched or not.
 
 ### item
 Displays an items name and description.
+
 |Parameters|Optional|Default|Description|
 |---|---|---|---|
 |name|No|N/A|name of the item|
@@ -111,6 +113,7 @@ Displays an items name and description.
 
 ### itemrecipe
 Displays an items recipe.
+
 |Parameters|Optional|Default|Description|
 |---|---|---|---|
 |name|No|N/A|name of the item|
@@ -118,12 +121,14 @@ Displays an items recipe.
 
 ### link
 links form buttons that link to other json menus
+
 |Parameters|Optional|Default|Description|
 |---|---|---|---|
 |url|No|N/A|Similar to the URL described in step 1, its the json path to the new menu|
 |width|Yes|-1|Width of the button, -1 spans whole UI|
 |height|Yes|25|Height of the button|
 |label|No|N/A|See Label|
+
 **Example**
 ```json
 {
@@ -175,7 +180,9 @@ this example shows a 2 column 2 row table.
   ]
 }
 
+
 ## Settlers Examples
-Menu Configurations: https://github.com/JBurlison/Pandaros.Settlers/tree/master/Pandaros.Settlers/Pandaros.Settlers/Help/Menus
-Mod Info: https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/modInfo.json#L12
-Localization: https://github.com/JBurlison/Pandaros.Settlers/tree/master/Pandaros.Settlers/Pandaros.Settlers/localization/en-US/help
+
+Menu Configurations: [https://github.com/JBurlison/Pandaros.Settlers/tree/master/Pandaros.Settlers/Pandaros.Settlers/Help/Menus](https://github.com/JBurlison/Pandaros.Settlers/tree/master/Pandaros.Settlers/Pandaros.Settlers/Help/Menus)
+Mod Info: [https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/modInfo.json#L12](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/modInfo.json#L12)
+Localization: [https://github.com/JBurlison/Pandaros.Settlers/tree/master/Pandaros.Settlers/Pandaros.Settlers/localization/en-US/help](https://github.com/JBurlison/Pandaros.Settlers/tree/master/Pandaros.Settlers/Pandaros.Settlers/localization/en-US/help)
