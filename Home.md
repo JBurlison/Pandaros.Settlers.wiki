@@ -50,7 +50,7 @@ That's it! You are ready to go! Settlers will scan each mod for the extension an
 * [Multi-Tier Science](https://github.com/JBurlison/Pandaros.Settlers/wiki/Multi-Tier-Science)
 * [Loot Tables](https://github.com/JBurlison/Pandaros.Settlers/wiki/Loot-Tables)
 
-### JSON only Extensions
+### JSON Extensions
 * [Adding Functioning Doors](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Functioning-doors-to-JSON)
 * [Adding Ore Layers](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Ore-Layers)
 * [Adding Connected Blocks, Magic Items, Armor and Weapons](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Magic-Items,-Armor-and-Weapons) - Connected blocks system works similar to minecrafts stair/fence/track..etc.. where blocks auto change based on blocked placed next to them.
