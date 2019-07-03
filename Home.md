@@ -17,11 +17,35 @@ Note: Right clicking on a berry bush now gives you 2 berries to help you recover
 * [Food!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Food!)
 * [Machines!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Machines!)
 * [Decorative Blocks!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Decorative-Blocks)
+* Trains
+* Player Magic Items
+* Mana Pumps, Pipes and Tanks
+* Mana Powered Machines
+* Mana Powered Propulsion Platform
+* In game Wiki Help menu
+* Colony Management Tool - Move jobs around, get information on each colonist and the player. Manage armor and weapons for players/colonists.
+* Sounds! Tons of sounds, makes your colony feel active and alive!
+* Item stats on toolips in Stockpile
+* Colony founding date/time in colony menu
+* Basic anti-grief that will not allow anyone not invited to your colony to change blocks in it.
+* New ore types!
 
 ## Jobs!
 * [Knights!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Knights!)
-* [Machinists!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Machinists!)
-* [Apothecary!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Apothecary!)
+* [Machinists!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Machinists!) - maintains non mana machines
+* [Apothecary!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Apothecary!) - Crafts magical reagents and healing items that are used by you and your colonists.
+* Train Conductor (for Propulsion Platform)
+* Advanced Crafter - Crafts all kinds of machines
+* Artificer - maintains mana machines 
+* Sorcerer - crafts magical armor, weapons and player items
+* Architect - Builds minecraft [schematics](https://www.minecraft-schematics.com/)
+
+## Happiness!
+* Happiness lowered when beds are too close
+* Happiness lowered for 1 in game day when colonists are bought while settlers are enabled.
+* Happiness lowered when there are not enough beds for settlers
+* Happiness lowered when there are not enough jobs for settlers
+* Guards attack slower when you do not have enough happiness
 
 For [/loot item names](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/localization/en-US/en-US.json) they are under the types node!
 
