@@ -18,9 +18,8 @@ The command /settlersconfig will reload the configuration file.
 |MinBossSpawnTimeSeconds|900|Minimum time in seconds between boss spawns.|
 |MaxBossSpawnTimeSeconds|1800|Maximum time in seconds between boss spawns.|
 |BossesCanBeDisabled|true|disables the /bosses on/off command on the server.|
-|MonstersCanBeDisabled|true|disables the /monsters on/off command on the server.|
-|MinColonistsCountForBosses|15|The minimum number of colonists required to get a boss spawn event| 
-|MaxSettlersToggle|3|Max number of times a player can turn settlers on or off. 0 to disable toggling of settlers|
+|MinColonistsCountForBosses|100|The minimum number of colonists required to get a boss spawn event| 
+|MaxSettlersToggle|4|Max number of times a player can turn settlers on or off. 0 to disable toggling of settlers|
 |SettlersEnabled|true|Settlers enabled true will make it so settlers are enabled by default when people join the server. false to disable settlers for people by default when they join the server.|
 |ColonistsRecruitment|true|When true allows players to recruit colonists while settlers are enabled. When false, disables the ability to buy colonists after 10 colonists have been recruited and settlers are enabled. If settlers are disabled, colonists will always be able to be recruited, ignoring this setting.|
 |AutoUpdate|true|When true checks github for an update once per hour. when there is an update, it automatically installs it. Requires server restart to apply. You can used the settlersversion to see if there is a pending restart.|
