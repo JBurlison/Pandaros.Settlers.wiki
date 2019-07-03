@@ -49,6 +49,7 @@ That's it! You are ready to go! Settlers will scan each mod for the extension an
 * [Adding Player Magic Items, Armor and Weapons in code](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Items-in-Code)
 * [Multi-Tier Science](https://github.com/JBurlison/Pandaros.Settlers/wiki/Multi-Tier-Science)
 * [Loot Tables](https://github.com/JBurlison/Pandaros.Settlers/wiki/Loot-Tables)
+* [Custom Zombies](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Custom-Zombies)
 
 ### JSON Extensions
 * [Adding Functioning Doors](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Functioning-doors-to-JSON)
