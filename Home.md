@@ -52,6 +52,7 @@ Note: You do not have to register your IHappinessCause and IHappinessEffect, set
 * [Multi-Tier Science](https://github.com/JBurlison/Pandaros.Settlers/wiki/Multi-Tier-Science)
 * [Loot Tables](https://github.com/JBurlison/Pandaros.Settlers/wiki/Loot-Tables)
 * [Custom Zombies](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Custom-Zombies)
+* [Animated Objects](https://github.com/JBurlison/Pandaros.Settlers/wiki/Animated-Objects)
 
 ### JSON Extensions
 * [Adding Functioning Doors](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Functioning-doors-to-JSON)
@@ -63,7 +64,6 @@ Note: You do not have to register your IHappinessCause and IHappinessEffect, set
 Here are some other features you can use that have plenty of public methods and utilities like creating configuration settings and adding new science and research!
 * [Logging](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/PandaLogger.cs#L62) - Check how creating a simple static class to write a full fledged file and console logger!
 * [Chat](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/PandaChat.cs)
-* [Adding Science and Research](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Research/PandaResearch.cs)
 * [Colonists Settlers! Inventory](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Entities/SettlerInventory.cs)
 * [Configuration Class](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Configuration.cs) - Similar to logging created a static class around the CSModConfiguration class to handle all of settlers configuration.
 * [Player State and Player Configuration](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Entities/PlayerState.cs)
