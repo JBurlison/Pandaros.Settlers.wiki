@@ -86,7 +86,7 @@ Note: You do not have to register your IHappinessCause and IHappinessEffect, set
 
 ### Other points of interest when extending Settlers!
 Here are some other features you can use that have plenty of public methods and utilities like creating configuration settings and adding new science and research!
-* [Logging](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/PandaLogger.cs#L62) - Check how creating a simple static class to write a full fledged file and console logger!
+* [Logging](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/PandaLogger.cs#L62) - Check how creating a simple static class to write a full fledged file and console logger for your mod!
 * [Chat](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/PandaChat.cs)
 * [Configuration Class](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Configuration.cs) - Similar to logging created a static class around the CSModConfiguration class to handle all of settlers configuration.
 * [Player State and Configuration](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Entities/PlayerState.cs)
