@@ -128,7 +128,8 @@ Displays the patchnotes for a mod if its configured in its mod info like this:
         "notes": [
           "Fixed stone slab name",
           "Fixed bug where colonists would be hurt after researching colonist health"
-      }
+         ]
+       }
      ]
 ```
 |Parameters|Optional|Default|Description|
