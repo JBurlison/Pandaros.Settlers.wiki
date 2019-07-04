@@ -93,3 +93,4 @@ Here are some other features you can use that have plenty of public methods and 
 * [Colony State and Configuration](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Entities/ColonyState.cs)
 * [Colonists Settlers Inventory, State and Configuration](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Entities/SettlerInventory.cs)
 * [Static Items](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Items/StaticItems.cs) [See here for static Items](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Items-in-Code)
+* [IOnTimedUpdate](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Extender/IOnTimedUpdate.cs) - callback for set update times
