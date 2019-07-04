@@ -119,6 +119,23 @@ Displays an items recipe.
 |name|No|N/A|name of the item|
 |position|Yes|0|Margin left|
 
+### patchnotes
+Displays the patchnotes for a mod if its configured in its mod info like this:
+```json
+    "patchnotes": [
+      {
+        "version": "0.8.2.0",
+        "notes": [
+          "Fixed stone slab name",
+          "Fixed bug where colonists would be hurt after researching colonist health",
+          ...
+      }
+     ]
+```
+|Parameters|Optional|Default|Description|
+|---|---|---|---|
+|mod|No|N/A|name of the mod to display the patchnotes for. Must match name in the modinfo|
+
 ### link
 links form buttons that link to other json menus
 
