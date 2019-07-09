@@ -23,6 +23,7 @@ The command /settlersconfig will reload the configuration file.
 |SettlersEnabled|true|Settlers enabled true will make it so settlers are enabled by default when people join the server. false to disable settlers for people by default when they join the server.|
 |ColonistsRecruitment|true|When true allows players to recruit colonists while settlers are enabled. When false, disables the ability to buy colonists after 10 colonists have been recruited and settlers are enabled. If settlers are disabled, colonists will always be able to be recruited, ignoring this setting.|
 |AutoUpdate|true|When true checks github for an update once per hour. when there is an update, it automatically installs it. Requires server restart to apply. You can used the settlersversion to see if there is a pending restart.|
+|AntigriefEnabled|true|When enabled, players that are not in you colony cannot edit block near your flag.|
 
 Note: Boss HP is based on number of colonists. See [Difficulties](https://github.com/JBurlison/Pandaros.Settlers/wiki/Game-Difficulties!)
 
