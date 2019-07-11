@@ -28,6 +28,7 @@ For the OpensMenuSettings:
 UIUrl. This URL is the json path to your wiki. examples of this in step 2
 
 Activation Type:
+
 0. Left Click
 1. Right Click
 
@@ -35,6 +36,7 @@ ItemName: name of the item.
 
 ## Step 2
 Create a wiki menu json. This menu has to be registered in the modinfo json
+
 **modinfo**
 ```json
 "Pandaros.Settlers.jsonFiles": [
