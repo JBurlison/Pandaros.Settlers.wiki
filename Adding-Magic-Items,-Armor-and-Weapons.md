@@ -19,7 +19,6 @@ then if none of these are present, loads as a [CSItem](https://github.com/JBurli
     "Luck": 0.03,
     "Skilled": 0.03,
     "Damage": { "Physical": 500.0 },
-    "IsMagical": true,
     "Rarity": 0
   }
 }
