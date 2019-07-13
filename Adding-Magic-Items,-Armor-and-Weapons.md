@@ -151,7 +151,8 @@ Float values can be made negative to reduce values.
     "categories": [ "Lantern" ],
     "icon": "./icons/RedLantern.png",
     "LightRange": 6,
-    "LightColor": "#FF5733"
+    "LightColor": "#FF5733",
+    "IsMagical": true
   }
 ```
 |Property|Type|Example Value|Description|
