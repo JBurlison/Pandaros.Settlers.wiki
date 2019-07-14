@@ -25,6 +25,12 @@ Create a minable type in your types.json
 Create a ores json. Name this file whatever you want. ores.json is fine.
 Chance is a percentage, 1-100.
 NOTE: there is an additional property "ScienceBiome" to only spawn ores in a specific biome.
+Biomes currently are:
+* sciencebiome.oldworld
+* sciencebiome.newworld
+* sciencebiome.fareast
+* sciencebiome.arctic
+* sciencebiome.tropics
 ```json
 [
   {
