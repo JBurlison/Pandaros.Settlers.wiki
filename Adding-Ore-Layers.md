@@ -44,7 +44,7 @@ Biomes currently are:
 ### Step 3
 Add the ores.json to your modinfo. In settlers, there is a custom json section. [Full example](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/modInfo.json#L12)
 ```json
-    "Pandaros.Settlers.jsonFiles": [
+    "Pandaros.API.jsonFiles": [
       {
         "fileType": "Pandaros.Settlers.OreLayers",
         "relativePath": "WorldGen/OreSettings.json"
