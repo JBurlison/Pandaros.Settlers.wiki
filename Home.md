@@ -1,5 +1,5 @@
 Welcome to the Pandaros.Settlers wiki!
-
+### [Become a Patron!](https://www.patreon.com/bePatron?u=4005274)
 ### [Discord](https://discord.gg/XpeGvYW)
 
 Note: Right clicking on a berry bush now gives you 2 berries to help you recover from a wipe of your colonists early game.
