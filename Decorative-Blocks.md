@@ -1,5 +1,2 @@
-## Blocks!:
-![Imgur](https://i.imgur.com/aVZDbqd.png)
-
-## Lava
-![Imgur](https://i.imgur.com/BYa4mFz.png)
+#### Carpet:
+![GitHub Logo](https://i.imgur.com/Qu12g7f.png)
