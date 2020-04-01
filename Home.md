@@ -41,7 +41,7 @@ Note: Right clicking on a berry bush now gives you 2 berries to help you recover
 * Artificer - maintains mana machines 
 * Sorcerer - crafts magical armor, weapons and player items
 * Architect - Builds minecraft [schematics](https://www.minecraft-schematics.com/)
-    * Schematics can be found here C:\Program Files (x86)\Steam\steamapps\workshop\content\366090\1923841626\Schematics if your steam is installed on your c drive.
+    * Schematics can be found/added here C:\Program Files (x86)\Steam\steamapps\workshop\content\366090\1923841626\Schematics if your steam is installed on your c drive.
 
 ## Happiness!
 * Happiness lowered when beds are too close
