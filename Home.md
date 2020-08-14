@@ -2,6 +2,10 @@ Welcome to the Pandaros.Settlers wiki!
 ### [Become a Patron!](https://www.patreon.com/bePatron?u=4005274)
 ### [Discord](https://discord.gg/XpeGvYW)
 
+If you are having multiplayer issues please enable port forwarding on your router. The steam API has a 1mb limit on packets and there is a large number of items in the mod. It breaks this 1mb limit. the fix is to allow direct connections via TCP by enabling port forwarding on your router.
+https://portforward.com/router.htm
+
+
 Note: Right clicking on a berry bush now gives you 2 berries to help you recover from a wipe of your colonists early game.
 
 * [Configuration!](https://github.com/JBurlison/Pandaros.Settlers/wiki/Configuration-File)
