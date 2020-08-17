@@ -60,12 +60,13 @@ For [/loot item names](https://github.com/JBurlison/Pandaros.Settlers/blob/maste
 The mod will check Github once an hour for an update. The server console will notify you when a restart is required to apply the update. You may also use the /settlersversion command in game to check if there is a update or if the server restart is required.
 
 ## To install!
-Head on over to [Releases](https://github.com/JBurlison/Pandaros.Settlers/releases) and grab the latest version.
+Head on over to [Releases](https://github.com/JBurlison/Pandaros.Settlers/releases) and grab the latest version. REQUIRES Pandaros.API: https://github.com/JBurlison/Pandaros.API/releases
 
 unzip into mods folder in `Steam\steamapps\common\Colony Survival\gamedata\mods\`
 
 The mod should be in `\Steam\steamapps\common\Colony Survival\gamedata\mods\Pandaros\Settlers\`
 
 Alternatively, you can use the [Mod Manager](https://steamcommunity.com/app/366090/discussions/8/1700541698701730951/) 
+
 
 Or on steam
